@@ -264,6 +264,13 @@ export default function Home() {
                 See how continuous data analysis becomes recommendations shaped
                 around your family's goals and risk tolerance.
               </p>
+              <a
+                href="https://vectorai360.com/"
+                className="btn btn-secondary btn-white"
+                style={{ marginTop: "18px" }}
+              >
+                Join Now
+              </a>
             </div>
             <div className="cta-form">
               <h4>Contact Form</h4>
