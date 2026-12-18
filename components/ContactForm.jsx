@@ -52,6 +52,9 @@ export default function ContactForm() {
       email: fd.get("email"),
       phone,
       offerName: "meritancingai_site",
+      custom1: window.location.origin + "/",
+      custom2: window.location.href,
+      custom3: "a",
     };
 
     try {
